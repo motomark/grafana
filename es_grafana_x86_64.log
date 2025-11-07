@@ -1,0 +1,81 @@
+logger=settings t=2025-11-07T16:03:43.474172638Z level=info msg="Starting Grafana" version=12.2.1 commit=563109b696e9c1cbaf345f2ab7a11f7f78422982 branch=release-12.2.1 compiled=2025-11-07T16:03:43Z
+logger=settings t=2025-11-07T16:03:43.47476659Z level=info msg="Config loaded from" file=/usr/share/grafana/conf/defaults.ini
+logger=settings t=2025-11-07T16:03:43.474790237Z level=info msg="Config loaded from" file=/etc/grafana/grafana.ini
+logger=settings t=2025-11-07T16:03:43.474794942Z level=info msg="Config overridden from command line" arg="default.paths.data=/var/lib/grafana"
+logger=settings t=2025-11-07T16:03:43.474798668Z level=info msg="Config overridden from command line" arg="default.paths.logs=/var/log/grafana"
+logger=settings t=2025-11-07T16:03:43.474802161Z level=info msg="Config overridden from command line" arg="default.paths.plugins=/var/lib/grafana/plugins"
+logger=settings t=2025-11-07T16:03:43.47480623Z level=info msg="Config overridden from command line" arg="default.paths.provisioning=/etc/grafana/provisioning"
+logger=settings t=2025-11-07T16:03:43.474810953Z level=info msg="Config overridden from command line" arg="default.log.mode=console"
+logger=settings t=2025-11-07T16:03:43.474818508Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_DATA=/var/lib/grafana"
+logger=settings t=2025-11-07T16:03:43.47482309Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_LOGS=/var/log/grafana"
+logger=settings t=2025-11-07T16:03:43.474826822Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_PLUGINS=/var/lib/grafana/plugins"
+logger=settings t=2025-11-07T16:03:43.474831229Z level=info msg="Config overridden from Environment variable" var="GF_PATHS_PROVISIONING=/etc/grafana/provisioning"
+logger=settings t=2025-11-07T16:03:43.474836539Z level=info msg=Target target=[all]
+logger=settings t=2025-11-07T16:03:43.474846624Z level=info msg="Path Home" path=/usr/share/grafana
+logger=settings t=2025-11-07T16:03:43.474851803Z level=info msg="Path Data" path=/var/lib/grafana
+logger=settings t=2025-11-07T16:03:43.4748556Z level=info msg="Path Logs" path=/var/log/grafana
+logger=settings t=2025-11-07T16:03:43.47485914Z level=info msg="Path Plugins" path=/var/lib/grafana/plugins
+logger=settings t=2025-11-07T16:03:43.474862589Z level=info msg="Path Provisioning" path=/etc/grafana/provisioning
+logger=settings t=2025-11-07T16:03:43.474867289Z level=info msg="App mode production"
+logger=featuremgmt t=2025-11-07T16:03:43.475424127Z level=info msg=FeatureToggles newDashboardSharingComponent=true dashboardSceneForViewers=true correlations=true logRowsPopoverMenu=true alertingImportYAMLUI=true awsDatasourcesTempCredentials=true logsExploreTableVisualisation=true alertingRuleVersionHistoryRestore=true alertRuleRestore=true dashboardScene=true recordedQueriesMulti=true improvedExternalSessionHandling=true cloudWatchCrossAccountQuerying=true onPremToCloudMigrations=true cloudWatchRoundUpEndTime=true alertingSaveStateCompressed=true influxdbBackendMigration=true ssoSettingsLDAP=true kubernetesDashboards=true transformationsRedesign=true dashgpt=true alertingRuleRecoverDeleted=true skipTokenRotationIfRecent=true logsInfiniteScrolling=true formatString=true grafanaconThemes=true alertingRulePermanentlyDelete=true unifiedRequestLog=true newFiltersUI=true azureMonitorPrometheusExemplars=true promQLScope=true alertingMigrationUI=true dataplaneFrontendFallback=true useSessionStorageForRedirection=true logsPanelControls=true alertingNotificationsStepMode=true tlsMemcached=true alertingQueryAndExpressionsStepMode=true preinstallAutoUpdate=true alertingUIOptimizeReducer=true newPDFRendering=true alertingBulkActionsInUI=true awsAsyncQueryCaching=true addFieldFromCalculationStatFunctions=true pinNavItems=true dashboardSceneSolo=true grafanaAssistantInProfilesDrilldown=true azureMonitorEnableUserAuth=true lokiLabelNamesQueryApi=true adhocFiltersInTooltips=true logsContextDatasourceUi=true panelMonitoring=true groupToNestedTableTransformation=true unifiedStorageHistoryPruner=true publicDashboardsScene=true lokiQuerySplitting=true cloudWatchNewLabelParsing=true annotationPermissionUpdate=true improvedExternalSessionHandlingSAML=true dashboardDsAdHocFiltering=true prometheusAzureOverrideAudience=true
+logger=sqlstore t=2025-11-07T16:03:43.475504097Z level=info msg="Connecting to DB" dbtype=sqlite3
+logger=migrator t=2025-11-07T16:03:43.494296473Z level=info msg="Locking database"
+logger=migrator t=2025-11-07T16:03:43.494336727Z level=info msg="Starting DB migrations"
+logger=migrator t=2025-11-07T16:03:43.524990103Z level=info msg="migrations completed" performed=0 skipped=674 duration=958.813µs
+logger=migrator t=2025-11-07T16:03:43.525968537Z level=info msg="Unlocking database"
+logger=secrets t=2025-11-07T16:03:43.526512292Z level=info msg="Envelope encryption state" enabled=true currentprovider=secretKey.v1
+logger=plugin.angulardetectorsprovider.dynamic t=2025-11-07T16:03:43.624866876Z level=info msg="Restored cache from database" duration=1.945527ms
+logger=resource-db t=2025-11-07T16:03:43.62718916Z level=info msg="Using database section" db_type=sqlite3
+logger=resource-db t=2025-11-07T16:03:43.627300181Z level=info msg="Initializing Resource DB" db_type=sqlite3 open_conn=0 in_use_conn=0 idle_conn=0 max_open_conn=0
+logger=resource-migrator t=2025-11-07T16:03:43.635161324Z level=info msg="Locking database"
+logger=resource-migrator t=2025-11-07T16:03:43.635209139Z level=info msg="Starting DB migrations"
+logger=resource-migrator t=2025-11-07T16:03:43.64558677Z level=info msg="migrations completed" performed=0 skipped=26 duration=71.604µs
+logger=resource-migrator t=2025-11-07T16:03:43.646131706Z level=info msg="Unlocking database"
+t=2025-11-07T16:03:43.646459616Z level=info caller=logger.go:214 time=2025-11-07T16:03:43.646436269Z msg="Using channel notifier" logger=sql-resource-server
+logger=plugin.store t=2025-11-07T16:03:43.648368025Z level=info msg="Loading plugins..."
+logger=plugins.registration t=2025-11-07T16:03:43.739893614Z level=info msg="Plugin registered" pluginId=grafana-exploretraces-app
+logger=plugins.registration t=2025-11-07T16:03:43.805636779Z level=info msg="Plugin registered" pluginId=grafana-lokiexplore-app
+logger=plugins.registration t=2025-11-07T16:03:43.846021684Z level=info msg="Plugin registered" pluginId=grafana-metricsdrilldown-app
+logger=plugins.registration t=2025-11-07T16:03:43.882919722Z level=info msg="Plugin registered" pluginId=grafana-pyroscope-app
+logger=plugin.store t=2025-11-07T16:03:43.882952081Z level=info msg="Plugins loaded" count=56 duration=234.584976ms
+logger=query_data t=2025-11-07T16:03:43.888651215Z level=info msg="Query Service initialization"
+logger=live.push_http t=2025-11-07T16:03:43.893503016Z level=info msg="Live Push Gateway initialization"
+logger=ngalert.notifier component=alertmanager orgID=1 t=2025-11-07T16:03:43.898955311Z level=info msg="Applying new configuration to Alertmanager" configHash=d2c56faca6af2a5772ff4253222f7386
+logger=ngalert.writer t=2025-11-07T16:03:43.910825472Z level=info msg="Setting up remote write using data sources" timeout=30s default_datasource_uid=
+logger=ngalert t=2025-11-07T16:03:43.910937072Z level=info msg="Using protobuf-based alert instance store"
+logger=ngalert.state.manager.persist t=2025-11-07T16:03:43.910958786Z level=info msg="Using rule state persister"
+logger=secret-migrator t=2025-11-07T16:03:43.914116829Z level=info msg="Locking database"
+logger=secret-migrator t=2025-11-07T16:03:43.91416115Z level=info msg="Starting DB migrations"
+logger=secret-migrator t=2025-11-07T16:03:43.916951211Z level=info msg="migrations completed" performed=0 skipped=24 duration=55.466µs
+logger=secret-migrator t=2025-11-07T16:03:43.917645521Z level=info msg="Unlocking database"
+logger=infra.usagestats.collector t=2025-11-07T16:03:43.918104584Z level=info msg="registering usage stat providers" usageStatsProvidersLen=2
+logger=ngalert.state.manager t=2025-11-07T16:03:43.918929027Z level=info msg="Warming state cache for startup"
+logger=grafanaStorageLogger t=2025-11-07T16:03:43.920099392Z level=info msg="Storage starting"
+logger=http.server t=2025-11-07T16:03:43.921480541Z level=info msg="HTTP Server Listen" address=[::]:3000 protocol=http subUrl= socket=
+logger=ngalert.multiorg.alertmanager t=2025-11-07T16:03:43.921755073Z level=info msg="Starting MultiOrg Alertmanager"
+logger=ngalert.state.manager t=2025-11-07T16:03:43.922067189Z level=info msg="State cache has been initialized" states=0 duration=3.135499ms
+logger=ngalert.scheduler t=2025-11-07T16:03:43.922122851Z level=info msg="Starting scheduler" tickInterval=10s maxAttempts=3
+logger=ngalert.scheduler t=2025-11-07T16:03:43.922191013Z level=info msg=starting component=ticker first_tick=2025-11-07T16:03:50Z
+logger=provisioning.alerting t=2025-11-07T16:03:43.965344504Z level=info msg="starting to provision alerting"
+logger=provisioning.alerting t=2025-11-07T16:03:43.965374811Z level=info msg="finished to provision alerting"
+logger=provisioning.dashboard t=2025-11-07T16:03:43.965681538Z level=info msg="starting to provision dashboards"
+logger=provisioning.dashboard t=2025-11-07T16:03:43.965702098Z level=info msg="finished to provision dashboards"
+logger=grafana.update.checker t=2025-11-07T16:03:43.972858645Z level=info msg="Update check succeeded" duration=54.211089ms
+logger=plugins.update.checker t=2025-11-07T16:03:43.98403651Z level=info msg="Update check succeeded" duration=65.384063ms
+logger=grafana-apiserver t=2025-11-07T16:03:44.089621856Z level=info msg="Adding GroupVersion folder.grafana.app v1beta1 to ResourceManager"
+logger=grafana-apiserver t=2025-11-07T16:03:44.091889124Z level=info msg="Adding GroupVersion iam.grafana.app v0alpha1 to ResourceManager"
+logger=grafana-apiserver t=2025-11-07T16:03:44.092613872Z level=info msg="Adding GroupVersion userstorage.grafana.app v0alpha1 to ResourceManager"
+logger=grafana-apiserver t=2025-11-07T16:03:44.092935768Z level=info msg="Adding GroupVersion features.grafana.app v0alpha1 to ResourceManager"
+logger=grafana-apiserver t=2025-11-07T16:03:44.094897957Z level=info msg="Adding GroupVersion notifications.alerting.grafana.app v0alpha1 to ResourceManager"
+logger=grafana-apiserver t=2025-11-07T16:03:44.101639187Z level=info msg="Adding GroupVersion dashboard.grafana.app v1beta1 to ResourceManager"
+logger=grafana-apiserver t=2025-11-07T16:03:44.102131578Z level=info msg="Adding GroupVersion dashboard.grafana.app v0alpha1 to ResourceManager"
+logger=grafana-apiserver t=2025-11-07T16:03:44.102598913Z level=info msg="Adding GroupVersion dashboard.grafana.app v2beta1 to ResourceManager"
+logger=grafana-apiserver t=2025-11-07T16:03:44.103157172Z level=info msg="Adding GroupVersion dashboard.grafana.app v2alpha1 to ResourceManager"
+logger=grafana-apiserver t=2025-11-07T16:03:44.104392609Z level=info msg="Adding GroupVersion playlist.grafana.app v0alpha1 to ResourceManager"
+t=2025-11-07T16:03:44.104466072Z level=info caller=logger.go:214 time=2025-11-07T16:03:44.104458729Z msg="Installed APIs for app" app=playlist
+logger=grafana-apiserver t=2025-11-07T16:03:44.104617409Z level=info msg="Skipping API plugins.grafana.app/v0alpha1 because it has no resources."
+t=2025-11-07T16:03:44.104735506Z level=info caller=logger.go:214 time=2025-11-07T16:03:44.104730377Z msg="Installed APIs for app" app=plugins
+t=2025-11-07T16:03:44.167578919Z level=info caller=logger.go:214 time=2025-11-07T16:03:44.167574901Z msg="App initialized" app=playlist
+logger=app-registry t=2025-11-07T16:03:44.1676227Z level=info msg="app registry initialized"
+t=2025-11-07T16:03:44.167613849Z level=info caller=logger.go:214 time=2025-11-07T16:03:44.167609134Z msg="App initialized" app=plugins
+logger=infra.usagestats t=2025-11-07T16:04:49.930665131Z level=info msg="Usage stats are ready to report"
